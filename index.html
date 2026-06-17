@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f9f9f8;
+      --surface: #ffffff;
+      --border: #e4e4e0;
+      --text-primary: #1a1a18;
+      --text-secondary: #6b6b66;
+      --text-tertiary: #9b9b94;
+      --green-bg: #eaf3de;
+      --green-border: #97c459;
+      --green-text: #3b6d11;
+      --amber-bg: #faeeda;
+      --amber-border: #ef9f27;
+      --amber-text: #854f0b;
+      --radius: 8px;
+      --radius-lg: 12px;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding: 0;
+    }
+
+    /* Header */
+    .header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 0;
+    }
+    .header-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .header h1 {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 0.75rem;
+    }
+    .legend {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .ldot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* Main layout */
+    .main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    /* Section */
+    .section {
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .section:last-child { border-bottom: none; }
+
+    .section-row {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--text-tertiary);
+      padding-top: 6px;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Chips */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px 6px 8px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+    .chip.open {
+      background: var(--amber-bg);
+      border-color: var(--amber-border);
+      color: var(--amber-text);
+    }
+    .chip img {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .chip .ini {
+      width: 18px;
+      height: 18px;
+      border-radius: 3px;
+      background: #f0f0ee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+    }
+    .chip .sub {
+      font-size: 11px;
+      color: var(--text-tertiary);
+      margin-left: -2px;
+    }
+    .chip .badge {
+      font-size: 10px;
+      font-weight: 500;
+      background: var(--amber-border);
+      color: #fff;
+      border-radius: 4px;
+      padding: 1px 5px;
+      margin-left: 1px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .section-row {
+        grid-template-columns: 1fr;
+        gap: 0.6rem;
+      }
+      .header h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <h1>Tech stack</h1>
+    <div class="legend">
+      <div class="legend-item"><div class="ldot" style="background:#3b6d11;"></div>Confirmed</div>
+      <div class="legend-item"><div class="ldot" style="background:#ef9f27;"></div>Open / TBD</div>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Cloud</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Microsoft Azure</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Languages</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="">TypeScript</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="">Node.js</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Application frameworks</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="">Next.js <span class="sub">(React)</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" alt="">NestJS</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Databases</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL Flexible Server</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" alt="">Elasticsearch on Elastic Cloud</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">ORM</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" alt="">Prisma</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Media storage</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare R2</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare Images</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">AI / LLM</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure AI Foundry</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Async jobs</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="">pg-boss</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Ancillary services</span>
+      <div class="chip-grid">
+        <div class="chip"><div class="ini" style="background:#e8f4f0;color:#1a7a5e;">BA</div>BetterAuth</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/contentful.svg" alt="" style="filter:invert(30%) sepia(80%) saturate(500%) hue-rotate(175deg);">Contentful <span class="sub">CMS</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/hubspot.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(500%) hue-rotate(350deg);">HubSpot <span class="sub">CRM</span></div>
+        <div class="chip open"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mapbox.svg" alt="" style="filter:invert(20%) sepia(90%) saturate(400%) hue-rotate(185deg);">Mapbox <span class="badge">TBD</span></div>
+        <div class="chip"><div class="ini" style="background:#e8f0fe;color:#1a56db;">Px</div>Propexo <span class="sub">PMS gateway</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Analytics</span>
+      <div class="chip-grid">
+        <div class="chip open"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/posthog.svg" alt="" style="filter:invert(45%) sepia(70%) saturate(500%) hue-rotate(10deg);">PostHog <span class="badge">TBD</span></div>
+        <div class="chip open"><div class="ini" style="background:#f0f4ff;color:#3355dd;">Am</div>Amplitude <span class="badge">TBD</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Testing</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/vitest.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(400%) hue-rotate(90deg);">Vitest</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">React Testing Library</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="">Playwright</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Source control</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">GitHub</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Build and deployment</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="">Terraform</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">GitHub Actions</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="">Docker</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure Container Apps</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/pnpm.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(400%) hue-rotate(180deg);">pnpm</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Monitoring and code analysis</span>
+      <div class="chip-grid">
+        <div class="chip"><div class="ini" style="background:#f0f0ff;color:#4040cc;">OT</div>OpenTelemetry</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/datadog.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(600%) hue-rotate(330deg);">Datadog</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/biome.svg" alt="" style="filter:invert(30%) sepia(80%) saturate(500%) hue-rotate(175deg);">Biome</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" alt="">ESLint</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Security</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/snyk.svg" alt="" style="filter:invert(35%) sepia(90%) saturate(400%) hue-rotate(220deg);">Snyk</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+</body>
+</html>
