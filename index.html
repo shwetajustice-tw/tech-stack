@@ -23,6 +23,9 @@
       --amber-bg: #faeeda;
       --amber-border: #ef9f27;
       --amber-text: #854f0b;
+      --blue-bg: #e3edfb;
+      --blue-border: #4f86c6;
+      --blue-text: #1f4e79;
       --radius: 8px;
       --radius-lg: 12px;
     }
@@ -130,6 +133,11 @@
       border-color: var(--amber-border);
       color: var(--amber-text);
     }
+    .chip.progress {
+      background: var(--blue-bg);
+      border-color: var(--blue-border);
+      color: var(--blue-text);
+    }
     .chip img {
       width: 18px;
       height: 18px;
@@ -163,6 +171,15 @@
       padding: 1px 5px;
       margin-left: 1px;
     }
+    .chip .badge-progress {
+      font-size: 10px;
+      font-weight: 500;
+      background: var(--blue-border);
+      color: #fff;
+      border-radius: 4px;
+      padding: 1px 5px;
+      margin-left: 1px;
+    }
 
     /* Responsive */
     @media (max-width: 600px) {
@@ -181,6 +198,7 @@
     <h1>Tech stack</h1>
     <div class="legend">
       <div class="legend-item"><div class="ldot" style="background:#3b6d11;"></div>Confirmed</div>
+      <div class="legend-item"><div class="ldot" style="background:#4f86c6;"></div>In progress</div>
       <div class="legend-item"><div class="ldot" style="background:#ef9f27;"></div>Open / TBD</div>
     </div>
   </div>
@@ -271,9 +289,31 @@
       <div class="chip-grid">
         <div class="chip"><div class="ini" style="background:#e8f4f0;color:#1a7a5e;">BA</div>BetterAuth</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/contentful.svg" alt="" style="filter:invert(30%) sepia(80%) saturate(500%) hue-rotate(175deg);">Contentful <span class="sub">CMS</span></div>
-        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/hubspot.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(500%) hue-rotate(350deg);">HubSpot <span class="sub">CRM</span></div>
-        <div class="chip open"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mapbox.svg" alt="" style="filter:invert(20%) sepia(90%) saturate(400%) hue-rotate(185deg);">Mapbox <span class="badge">TBD</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/hubspot.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(500%) hue-rotate(350deg);">HubSpot <span class="sub">via Engaging.io</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/googlemaps.svg" alt="" style="filter:invert(30%) sepia(90%) saturate(500%) hue-rotate(190deg);">Google Maps</div>
         <div class="chip"><div class="ini" style="background:#e8f0fe;color:#1a56db;">Px</div>Propexo <span class="sub">PMS gateway</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">PMS integrations</span>
+      <div class="chip-grid">
+        <div class="chip progress"><div class="ini" style="background:#dce9fb;color:#1f4e79;">En</div>Entrata ILS <span class="badge-progress">In progress</span></div>
+        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">En</div>Entrata Partner <span class="badge">TBD</span></div>
+        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">AF</div>AppFolio <span class="badge">TBD</span></div>
+        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">Ya</div>Yardi <span class="badge">TBD</span></div>
+        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">RP</div>RealPage <span class="badge">TBD</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Marketing partner</span>
+      <div class="chip-grid">
+        <div class="chip"><div class="ini" style="background:#f0f0ee;color:#6b6b66;">MV3</div>MV3</div>
       </div>
     </div>
   </div>
@@ -282,8 +322,7 @@
     <div class="section-row">
       <span class="section-label">Analytics</span>
       <div class="chip-grid">
-        <div class="chip open"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/posthog.svg" alt="" style="filter:invert(45%) sepia(70%) saturate(500%) hue-rotate(10deg);">PostHog <span class="badge">TBD</span></div>
-        <div class="chip open"><div class="ini" style="background:#f0f4ff;color:#3355dd;">Am</div>Amplitude <span class="badge">TBD</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/posthog.svg" alt="" style="filter:invert(45%) sepia(70%) saturate(500%) hue-rotate(10deg);">PostHog</div>
       </div>
     </div>
   </div>
