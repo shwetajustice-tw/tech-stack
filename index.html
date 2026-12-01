@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tech Stack</title>
+  <title>College Pads: Tech Stack</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -23,9 +23,6 @@
       --amber-bg: #faeeda;
       --amber-border: #ef9f27;
       --amber-text: #854f0b;
-      --blue-bg: #e3edfb;
-      --blue-border: #4f86c6;
-      --blue-text: #1f4e79;
       --radius: 8px;
       --radius-lg: 12px;
     }
@@ -133,10 +130,21 @@
       border-color: var(--amber-border);
       color: var(--amber-text);
     }
-    .chip.progress {
-      background: var(--blue-bg);
-      border-color: var(--blue-border);
-      color: var(--blue-text);
+    .chip.noadr {
+      border-style: dashed;
+      border-color: var(--text-tertiary);
+    }
+    .ldot.noadr {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      border: 1px dashed var(--text-tertiary);
+      background: transparent;
+    }
+    .updated {
+      font-size: 12px;
+      color: var(--text-tertiary);
+      margin-bottom: 0.75rem;
     }
     .chip img {
       width: 18px;
@@ -171,15 +179,6 @@
       padding: 1px 5px;
       margin-left: 1px;
     }
-    .chip .badge-progress {
-      font-size: 10px;
-      font-weight: 500;
-      background: var(--blue-border);
-      color: #fff;
-      border-radius: 4px;
-      padding: 1px 5px;
-      margin-left: 1px;
-    }
 
     /* Responsive */
     @media (max-width: 600px) {
@@ -196,9 +195,10 @@
 <header class="header">
   <div class="header-inner">
     <h1>Tech stack</h1>
+    <p class="updated">Last updated 1 December 2026.</p>
     <div class="legend">
       <div class="legend-item"><div class="ldot" style="background:#3b6d11;"></div>Confirmed</div>
-      <div class="legend-item"><div class="ldot" style="background:#4f86c6;"></div>In progress</div>
+      <div class="legend-item"><div class="ldot noadr"></div>In use, no ADR yet</div>
       <div class="legend-item"><div class="ldot" style="background:#ef9f27;"></div>Open / TBD</div>
     </div>
   </div>
@@ -212,6 +212,18 @@
       <div class="chip-grid">
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Microsoft Azure</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Hosting and edge</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflareworkers.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare Workers <span class="sub">web app, via OpenNext</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure Container Apps <span class="sub">API</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare WAF and CDN</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Workers KV <span class="sub">page cache</span></div>
       </div>
     </div>
   </div>
@@ -238,10 +250,26 @@
 
   <div class="section">
     <div class="section-row">
-      <span class="section-label">Databases</span>
+      <span class="section-label">Libraries</span>
+      <div class="chip-grid">
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/zod.svg" alt="" style="filter:invert(30%) sepia(80%) saturate(500%) hue-rotate(190deg);">Zod <span class="sub">validation, both apps</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="">Tailwind CSS</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/radixui.svg" alt="">Radix UI</div>
+        <div class="chip noadr"><div class="ini" style="background:#efeafd;color:#5b3fd1;">UDS</div>UDS design system</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/reactquery.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(600%) hue-rotate(330deg);">TanStack Query</div>
+        <div class="chip noadr"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/reacthookform.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(500%) hue-rotate(300deg);">React Hook Form</div>
+        <div class="chip"><div class="ini" style="background:#eef2ff;color:#3b4fd8;">i18n</div>next-intl</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Data stores</span>
       <div class="chip-grid">
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL Flexible Server</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" alt="">Elasticsearch on Elastic Cloud</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="">Azure Managed Redis <span class="sub">cache</span></div>
       </div>
     </div>
   </div>
@@ -257,10 +285,11 @@
 
   <div class="section">
     <div class="section-row">
-      <span class="section-label">Media storage</span>
+      <span class="section-label">Files and media</span>
       <div class="chip-grid">
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare R2</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudflare.svg" alt="" style="filter:invert(55%) sepia(80%) saturate(600%) hue-rotate(10deg);">Cloudflare Images</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure Blob Storage <span class="sub">backups and archives</span></div>
       </div>
     </div>
   </div>
@@ -269,7 +298,7 @@
     <div class="section-row">
       <span class="section-label">AI / LLM</span>
       <div class="chip-grid">
-        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure AI Foundry</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure AI Foundry <span class="sub">via Vercel AI SDK</span></div>
       </div>
     </div>
   </div>
@@ -285,35 +314,51 @@
 
   <div class="section">
     <div class="section-row">
-      <span class="section-label">Ancillary services</span>
+      <span class="section-label">Identity</span>
       <div class="chip-grid">
-        <div class="chip"><div class="ini" style="background:#e8f4f0;color:#1a7a5e;">BA</div>BetterAuth</div>
+        <div class="chip"><div class="ini" style="background:#e8f4f0;color:#1a7a5e;">BA</div>BetterAuth <span class="sub">sign-in and SSO</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Content</span>
+      <div class="chip-grid">
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/contentful.svg" alt="" style="filter:invert(30%) sepia(80%) saturate(500%) hue-rotate(175deg);">Contentful <span class="sub">CMS</span></div>
-        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/hubspot.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(500%) hue-rotate(350deg);">HubSpot <span class="sub">via Engaging.io</span></div>
-        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/googlemaps.svg" alt="" style="filter:invert(30%) sepia(90%) saturate(500%) hue-rotate(190deg);">Google Maps</div>
-        <div class="chip"><div class="ini" style="background:#e8f0fe;color:#1a56db;">Px</div>Propexo <span class="sub">PMS gateway</span></div>
       </div>
     </div>
   </div>
 
   <div class="section">
     <div class="section-row">
-      <span class="section-label">PMS integrations</span>
+      <span class="section-label">Email and CRM</span>
       <div class="chip-grid">
-        <div class="chip progress"><div class="ini" style="background:#dce9fb;color:#1f4e79;">En</div>Entrata ILS <span class="badge-progress">In progress</span></div>
-        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">En</div>Entrata Partner <span class="badge">TBD</span></div>
-        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">AF</div>AppFolio <span class="badge">TBD</span></div>
-        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">Ya</div>Yardi <span class="badge">TBD</span></div>
-        <div class="chip open"><div class="ini" style="background:#f7e3c2;color:#854f0b;">RP</div>RealPage <span class="badge">TBD</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure Communication Services <span class="sub">account emails</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/hubspot.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(500%) hue-rotate(350deg);">HubSpot <span class="sub">CRM and business emails</span></div>
       </div>
     </div>
   </div>
 
   <div class="section">
     <div class="section-row">
-      <span class="section-label">Marketing partner</span>
+      <span class="section-label">Maps and location</span>
       <div class="chip-grid">
-        <div class="chip"><div class="ini" style="background:#f0f0ee;color:#6b6b66;">MV3</div>MV3</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/googlemaps.svg" alt="" style="filter:invert(27%) sepia(89%) saturate(2613%) hue-rotate(343deg) brightness(97%) contrast(94%);">Google Maps</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/google.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(500%) hue-rotate(190deg);">Google Places <span class="sub">address entry</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/google.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(500%) hue-rotate(190deg);">Google Routes <span class="sub">point-to-point routes</span></div>
+        <div class="chip"><div class="ini" style="background:#e6f6f4;color:#0f766e;">TT</div>TravelTime <span class="sub">travel-time search</span></div>
+        <div class="chip"><div class="ini" style="background:#fef3e6;color:#b45309;">Gc</div>Geocodio <span class="sub">geocoding</span></div>
+        <div class="chip open"><div class="ini" style="background:#fff7e8;color:#854f0b;">Map</div>Map data layer provider <span class="badge">TBD</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Property data</span>
+      <div class="chip-grid">
+        <div class="chip"><div class="ini" style="background:#e8f0fe;color:#1a56db;">PMS</div>PMS integration <span class="sub">direct vendor adapters</span></div>
       </div>
     </div>
   </div>
@@ -334,6 +379,12 @@
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/vitest.svg" alt="" style="filter:invert(40%) sepia(80%) saturate(400%) hue-rotate(90deg);">Vitest</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">React Testing Library</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="">Playwright</div>
+        <div class="chip"><div class="ini" style="background:#eef6ee;color:#2f6f3a;">Pa</div>Pact <span class="sub">contract tests</span></div>
+        <div class="chip"><div class="ini" style="background:#f3eefc;color:#6b3fb8;">ax</div>axe-core <span class="sub">accessibility</span></div>
+        <div class="chip"><div class="ini" style="background:#eaf4fb;color:#1f6fa8;">Tc</div>Testcontainers <span class="sub">integration tests</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mockserviceworker.svg" alt="" style="filter:invert(45%) sepia(80%) saturate(500%) hue-rotate(350deg);">MSW <span class="sub">API mocks</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/lighthouse.svg" alt="" style="filter:invert(45%) sepia(80%) saturate(500%) hue-rotate(10deg);">Lighthouse <span class="sub">performance</span></div>
+        <div class="chip"><div class="ini" style="background:#fdeef0;color:#b4233a;">pf</div>promptfoo <span class="sub">LLM evals</span></div>
       </div>
     </div>
   </div>
@@ -354,20 +405,30 @@
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="">Terraform</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">GitHub Actions</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="">Docker</div>
-        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure Container Apps</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure Container Registry</div>
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/pnpm.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(400%) hue-rotate(180deg);">pnpm</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/renovatebot.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(400%) hue-rotate(180deg);">Renovate <span class="sub">dependency updates</span></div>
       </div>
     </div>
   </div>
 
   <div class="section">
     <div class="section-row">
-      <span class="section-label">Monitoring and code analysis</span>
+      <span class="section-label">Monitoring</span>
       <div class="chip-grid">
-        <div class="chip"><div class="ini" style="background:#f0f0ff;color:#4040cc;">OT</div>OpenTelemetry</div>
-        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/datadog.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(600%) hue-rotate(330deg);">Datadog</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/opentelemetry.svg" alt="" style="filter:invert(30%) sepia(80%) saturate(500%) hue-rotate(220deg);">OpenTelemetry</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/datadog.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(600%) hue-rotate(330deg);">Datadog <span class="sub">APM, logs, RUM</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-row">
+      <span class="section-label">Code quality</span>
+      <div class="chip-grid">
         <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/biome.svg" alt="" style="filter:invert(30%) sepia(80%) saturate(500%) hue-rotate(175deg);">Biome</div>
-        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" alt="">ESLint</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" alt="">ESLint <span class="sub">module boundaries</span></div>
+        <div class="chip"><div class="ini" style="background:#f0f0ee;color:#55554f;">Md</div>Madge <span class="sub">circular dependencies</span></div>
       </div>
     </div>
   </div>
@@ -376,7 +437,11 @@
     <div class="section-row">
       <span class="section-label">Security</span>
       <div class="chip-grid">
-        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/snyk.svg" alt="" style="filter:invert(35%) sepia(90%) saturate(400%) hue-rotate(220deg);">Snyk</div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/snyk.svg" alt="" style="filter:invert(35%) sepia(90%) saturate(400%) hue-rotate(220deg);">Snyk <span class="sub">code and dependencies</span></div>
+        <div class="chip"><div class="ini" style="background:#fdecec;color:#b42318;">gl</div>gitleaks <span class="sub">secret scanning</span></div>
+        <div class="chip"><div class="ini" style="background:#eaf6ef;color:#1e7a46;">Sg</div>Semgrep <span class="sub">tenant isolation rule</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/trivy.svg" alt="" style="filter:invert(35%) sepia(80%) saturate(400%) hue-rotate(180deg);">Trivy <span class="sub">container images</span></div>
+        <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure Key Vault <span class="sub">secrets</span></div>
       </div>
     </div>
   </div>
